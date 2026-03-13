@@ -1,0 +1,21 @@
+# Dependency folders
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (Rahasia)
+.env
+.env.local
+
+# IDE folders
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Backend Uploads (Jangan diupload agar repository tetap bersih)
+backend/uploads/*
+!backend/uploads/.gitkeep
